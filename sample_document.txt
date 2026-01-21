@@ -1,0 +1,26 @@
+# Sample Document for Jarvis Testing
+
+## Introduction
+This is a sample document to test the Jarvis AI assistant capabilities. Jarvis is designed to understand and respond to queries about your documents using a combination of local LLMs and vector databases.
+
+## Key Features
+- Natural language understanding
+- Document analysis and comprehension
+- Context-aware responses
+- Conversational memory
+- Self-hosted privacy
+
+## How Jarvis Works
+Jarvis uses a Retrieval-Augmented Generation (RAG) pipeline to provide accurate responses to user queries. When you upload documents, Jarvis:
+
+1. Splits the document into manageable chunks
+2. Generates embeddings for each chunk
+3. Stores these embeddings in a vector database
+4. When queried, retrieves relevant chunks
+5. Generates responses based on the retrieved context
+
+## Benefits of Self-Hosting
+By hosting Jarvis locally, you maintain complete control over your data and privacy. No external APIs are used, ensuring your documents remain secure on your own infrastructure.
+
+## Conclusion
+This sample document demonstrates the kind of content Jarvis can analyze and respond to. Try uploading this document and asking questions about its content!
